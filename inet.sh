@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# See https://github.com/rokath/inet for details.
+
 set -u
 
 SCRIPT_NAME="$(basename "$0")"
