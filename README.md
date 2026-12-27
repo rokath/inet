@@ -2,7 +2,6 @@
 
 `inet.sh` is a small cross-platform helper to disable and re-enable internet access for Wi-Fi and Ethernet adapters from the command line.
 
-
 ![License](https://img.shields.io/github/license/rokath/inet) ![GitHub issues](https://img.shields.io/github/issues/rokath/inet) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://makeapullrequest.com) 
 
 ## Usage
